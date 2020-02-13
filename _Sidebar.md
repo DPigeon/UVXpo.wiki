@@ -6,7 +6,7 @@
 #### [Milestone 2: Document](https://docs.google.com/document/d/1qNUQVNygwSeZGLYAiV7kmtB4vxPfkdgUX1IdTf2Z6Xk)
 ## Sprints
 ### Sprint 1
-#### [Scrum Meeting 1]()
+#### [Scrum Meeting 1](Scrum-Meeting-1)
 #### [Scrum Meeting 2]()
 #### [Scrum Meeting 3]()
 ### Sprint 2
