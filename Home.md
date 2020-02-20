@@ -1,6 +1,6 @@
 ## The tentative app's architecture
 
-<img width="800" src="https://user-images.githubusercontent.com/37888675/73795839-9d116800-4779-11ea-8104-a8828a3c562e.png">
+<img width="800" src="https://user-images.githubusercontent.com/37888675/74907900-5a0ee180-5382-11ea-9bbf-1d561ff70f8d.png">
 
 ## The Skeleton's UI App
 
