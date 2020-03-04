@@ -1,7 +1,8 @@
-## The tentative app's architecture
+## Wireframes of the App
 
-<img width="800" src="https://user-images.githubusercontent.com/37888675/74907900-5a0ee180-5382-11ea-9bbf-1d561ff70f8d.png">
+<img width="650" src="https://user-images.githubusercontent.com/37888675/75913010-1efbbc00-5e20-11ea-9796-607d80556174.png">
 
-## The Skeleton's UI App
+## System Architecture
 
-![Sketch of app](https://user-images.githubusercontent.com/37888675/74616059-b1e3e900-50f3-11ea-80d8-6c3f389b5807.png)
+![System Architecture](https://user-images.githubusercontent.com/37888675/75913072-3fc41180-5e20-11ea-9345-de4cee5e80bb.png)
+
