@@ -1,7 +1,7 @@
 # Location: Discord 
 ### Date: March 2nd 2020
 ### Time: 6:40PM - 7:20PM 
-### Attendees: 
+### Attendees: David, Hrichik, Pirey, Thamina, Xuebin & Nicolas
 <u>Agenda</u>:
 
 Typical scrum meeting: ask everyone what they did, what they plan to do and if they need help.
