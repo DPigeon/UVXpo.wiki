@@ -11,7 +11,7 @@ Simulation: Find a new plan
 <u>Action Item</u>:
 - Xuebin: was able to make a connection from the phone to the microcontrolller
 - Hrichik: Wrote the intro for the doc. He is gonna take some measurements for the simulation today with 3 cases
-- Myself: I've been working on a unit test for bluetooth connection on the phone, I wrote the Wireframe part in the doc and tried to find some results for the simulation but couldnt
+- David: I've been working on a unit test for bluetooth connection on the phone, I wrote the Wireframe part in the doc and tried to find some results for the simulation but couldnt
 - Thamina: finished the faq task
 
 <u>Other</u>:<br/><br/>
