@@ -1,11 +1,11 @@
 ## Documents
 ##### [Product Backlog](https://drive.google.com/file/d/1JhcS_RcG1iztsRLDcidKWIvKTTOUP1Ac)
 ##### [Team Blog](https://drive.google.com/file/d/1kfTixxXptUM_ttBSOLchVpriQ6q0P8QH)
-##### [Scrum Assignment #1](https://docs.google.com/document/d/1QC7u6m02sjGZcR01cxSvoEYHZo3LX6kSbp41_VJorYU)
 ## Milestones
 ##### [Milestone 1: Document](https://docs.google.com/document/d/1lPl6cQFvrQh1inj5bLRuyRg7gzdJ-14dUtw9KfXB5xE)
 ##### [Milestone 2: Document](https://docs.google.com/document/d/1qNUQVNygwSeZGLYAiV7kmtB4vxPfkdgUX1IdTf2Z6Xk)
 ## Sprints
+##### [Scrum Assignment #1](https://docs.google.com/document/d/1QC7u6m02sjGZcR01cxSvoEYHZo3LX6kSbp41_VJorYU)
 ### Sprint 1
 ##### [Scrum Meeting 1](Scrum-Meeting-1)
 ##### [Scrum Meeting 2](Scrum-Meeting-2)
