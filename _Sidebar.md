@@ -9,7 +9,7 @@
 ### Sprint 1
 ##### [Scrum Meeting 1](Scrum-Meeting-1)
 ##### [Scrum Meeting 2](Scrum-Meeting-2)
-##### [Scrum Meeting 3]()
+##### [Scrum Meeting 3](Scrum-Meeting-3)
 ### Sprint 2
 ##### [Scrum Meeting 4]()
 ##### [Scrum Meeting 5]()
