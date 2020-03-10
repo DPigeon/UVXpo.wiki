@@ -6,6 +6,7 @@
 ##### [Milestone 2: Document](https://docs.google.com/document/d/1qNUQVNygwSeZGLYAiV7kmtB4vxPfkdgUX1IdTf2Z6Xk)
 ## Sprints
 ##### [Scrum Assignment #1](https://docs.google.com/document/d/1QC7u6m02sjGZcR01cxSvoEYHZo3LX6kSbp41_VJorYU)
+##### [Scrum Assignment #2](https://docs.google.com/document/d/16A097u6mYC69Fs2feltjodVuqL-9_yVqfQTFMFPNdkk)
 ### Sprint 1
 ##### [Scrum Meeting 1](Scrum-Meeting-1)
 ##### [Scrum Meeting 2](Scrum-Meeting-2)
