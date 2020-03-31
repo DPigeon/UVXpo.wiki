@@ -16,6 +16,6 @@
 ##### [Scrum Meeting 5](Scrum-Meeting-5)
 ##### [Scrum Meeting 6](Scrum-Meeting-6)
 ### Sprint 3
-##### [Scrum Meeting 7]()
-##### [Scrum Meeting 8]()
-##### [Scrum Meeting 9]()
+##### [Scrum Meeting 7](Scrum-Meeting-7)
+##### [Scrum Meeting 8](Scrum-Meeting-8)
+##### [Scrum Meeting 9](Scrum-Meeting-9)
