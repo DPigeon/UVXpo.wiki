@@ -5,7 +5,7 @@
 <u>Agenda</u>:
 
 - Scrum meeting
-- Talk about the document
+- Talk about final demo date
 
 <u>Action Item</u>:
 Updated ourselves or what everyone did:
