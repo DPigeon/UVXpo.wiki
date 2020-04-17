@@ -1,8 +1,7 @@
 ## Wireframes of the App
 
-<img width="650" src="https://user-images.githubusercontent.com/37888675/77286168-12dd7e80-6ca9-11ea-9ab8-19f426de839d.png">
+<img width="650" src="https://user-images.githubusercontent.com/37888675/79600749-a68e4900-80b5-11ea-8fb2-54cf80318198.png">
 
 ## System Architecture
 
-![System Architecture](https://user-images.githubusercontent.com/37888675/75913072-3fc41180-5e20-11ea-9345-de4cee5e80bb.png)
-
+![System Architecture](https://user-images.githubusercontent.com/37888675/79600738-a2fac200-80b5-11ea-89aa-84a6b07a0d14.png)
