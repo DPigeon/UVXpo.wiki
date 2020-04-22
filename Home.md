@@ -1,6 +1,6 @@
 ## Wireframes of the App
 
-<img src="150" src="https://s4.gifyu.com/images/Small-Demo.gif">
+<img src="https://s4.gifyu.com/images/Small-Demo.gif">
 
 <img width="650" src="https://user-images.githubusercontent.com/37888675/79600749-a68e4900-80b5-11ea-8fb2-54cf80318198.png">
 
